@@ -1,129 +1,130 @@
-# 🏛️ SAMYAK — Architecture & Interior Design
+# 🏛️ SAMYAK | Architecture & Interior Design Platform
 
 <p align="center">
-  <img src="docs/assets/samyak-banner.png" alt="SAMYAK Architecture Banner" width="100%" />
-</p>
-
-<h3 align="center">Designing Spaces, Defining Lifestyles.</h3>
-
-<p align="center">
-  A modern architecture and interior design platform showcasing thoughtfully designed spaces, creative concepts, and architectural excellence.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:29231F,50:593D2B,100:A67C52&height=240&section=header&text=SAMYAK&fontSize=65&fontColor=F5F0E8&animation=fadeIn&fontAlignY=38&desc=Designing%20Spaces,%20Defining%20Lifestyles&descAlignY=60&descSize=18" width="100%" alt="SAMYAK Architecture Banner"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Architecture-Modern%20Design-A67C52?style=for-the-badge" alt="Architecture"/>
+</p>
+
+<p align="center">
+  A premium architecture and interior design platform built to showcase creative spaces, architectural projects, and design excellence through a refined digital experience.
 </p>
 
 ---
 
-## 📖 Introduction
+## 📌 Overview
 
-**SAMYAK** is an architecture and interior design website created to present architectural projects through a refined digital experience.
+**SAMYAK** is a modern architecture and interior design website designed to bring creativity, aesthetics, and functionality together in one digital platform.
 
-The platform combines elegant aesthetics, modern design principles, and intuitive navigation to help visitors explore architectural work, discover services, and connect with the design team.
+The platform provides visitors with an elegant experience to explore architectural projects, discover design services, understand the brand's vision, and connect with the design team.
 
-From residential spaces to commercial environments, SAMYAK aims to communicate the vision behind every project through a clean, sophisticated, and visually engaging interface.
+With a sophisticated visual identity, carefully structured content, and a modern full-stack architecture, SAMYAK aims to create a premium digital presence for an architecture and interior design business.
 
-### ✨ Our Vision
+The project focuses on delivering an experience where every section communicates creativity, professionalism, and attention to detail.
 
-To create a digital space where architecture meets creativity, functionality, and timeless design.
+### ✨ Our Philosophy
 
----
+**Designing Spaces, Defining Lifestyles.**
 
-## 🚀 Key Features
-
-### 1. 🏠 Modern Homepage
-- Premium landing page experience.
-- Architecture-focused hero section.
-- Elegant typography and visual presentation.
-- Dedicated sections for projects and services.
-- Clear navigation and calls to action.
-
-### 2. 🏗️ Projects & Portfolio
-- Showcase architectural and interior design projects.
-- Organized project presentation.
-- Dedicated project detail pages, where implemented.
-- Project imagery and descriptions.
-
-### 3. 🎨 Services Showcase
-- Present architecture and interior design services.
-- Dedicated service descriptions.
-- Structured service presentation.
-
-### 4. 💬 Client Perspectives
-- Dedicated section for client feedback and testimonials.
-- Builds trust through customer experiences.
-
-### 5. 📰 Journal
-- Architecture and design-related content.
-- Editorial-style content presentation.
-- Individual article pages, where implemented.
-
-### 6. 📩 Contact & Consultation
-- Contact information and enquiry experience.
-- Consultation-related calls to action.
-- Booking or enquiry functionality, where implemented.
-
-### 7. 🔐 Administration
-- Administrative functionality for managing website content, if enabled.
-- Protected access and role-based permissions, if implemented.
+We believe that great architecture is not just about creating buildings; it is about designing meaningful spaces that inspire the way people live and experience their surroundings.
 
 ---
 
-## 🛠️ Technology Stack
+## ✨ Key Features
 
-| Technology | Purpose |
+- **Premium Homepage:** Modern landing page with an architecture-focused visual experience.
+- **Projects & Portfolio:** Dedicated presentation of architectural and interior design projects.
+- **Project Details:** Structured project information and visual storytelling.
+- **Services Showcase:** Organized presentation of architecture and interior design services.
+- **Client Perspectives:** Dedicated space for showcasing client feedback and experiences.
+- **Journal Section:** Editorial-style content related to architecture, design, and creativity.
+- **Contact Experience:** A dedicated way for visitors to connect with the business.
+- **Consultation Experience:** Consultation-related enquiry and booking interface, where implemented.
+- **Responsive Design:** Layout designed to adapt across desktop, tablet, and mobile screens.
+- **Premium UI:** Carefully selected typography, spacing, imagery, and color combinations.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
 |---|---|
-| React.js | Frontend development |
-| Vite | Development server and build tool |
-| JavaScript | Application logic |
-| Tailwind CSS | Styling and responsive layouts |
-| Node.js | Backend runtime |
-| Express.js | Backend API framework |
-| MongoDB | Database |
-| Mongoose | MongoDB object modeling |
+| Frontend | React.js, JavaScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| ODM | Mongoose |
+| API Communication | HTTP REST API |
+| Version Control | Git, GitHub |
+| Development | JavaScript Full Stack |
 
 ---
 
-## 🏗️ System Architecture
+## 🎨 Design System
+
+SAMYAK follows a sophisticated architectural visual identity inspired by natural materials, warm tones, and contemporary design.
+
+| Color | Hex Code | Purpose |
+|---|---|---|
+| Dark Brown | `#593D2B` | Primary brand color |
+| Warm Brown | `#A67C52` | Accent color |
+| Ivory White | `#F5F0E8` | Background |
+| Sand Beige | `#D8C5AF` | Secondary surfaces |
+| Charcoal | `#29231F` | Typography and contrast |
+
+---
+
+## 🏗️ Application Architecture
+
+The application follows a client-server architecture with a React frontend, Node.js and Express backend, and MongoDB database.
 
 ```text
-                 ┌──────────────────────┐
-                 │       VISITOR        │
-                 └──────────┬───────────┘
-                            │
-                            ▼
-                 ┌──────────────────────┐
-                 │    React Frontend    │
-                 │      + Vite          │
-                 └──────────┬───────────┘
-                            │
-                       HTTP Requests
-                            │
-                            ▼
-                 ┌──────────────────────┐
-                 │   Node.js + Express  │
-                 │      Backend API     │
-                 └──────────┬───────────┘
-                            │
-                            ▼
-                 ┌──────────────────────┐
-                 │    MongoDB Atlas     │
-                 │       Database       │
-                 └──────────────────────┘
+                   ┌─────────────────────────┐
+                   │         VISITOR         │
+                   └────────────┬────────────┘
+                                │
+                                ▼
+                   ┌─────────────────────────┐
+                   │     React Frontend      │
+                   │       + Vite            │
+                   └────────────┬────────────┘
+                                │
+                         HTTP Requests
+                                │
+                                ▼
+                   ┌─────────────────────────┐
+                   │    Express.js API       │
+                   │      Node.js            │
+                   └────────────┬────────────┘
+                                │
+                                ▼
+                   ┌─────────────────────────┐
+                   │      Mongoose           │
+                   │    Data Modeling        │
+                   └────────────┬────────────┘
+                                │
+                                ▼
+                   ┌─────────────────────────┐
+                   │      MongoDB Atlas      │
+                   │        Database         │
+                   └─────────────────────────┘
 ```
 
 ---
 
 ## 📂 Project Structure
 
-Reference structure — update it to match the actual repository.
+The following is a reference structure. Adjust it to match the actual repository.
 
 ```text
 Samyak_Architect/
@@ -137,7 +138,9 @@ Samyak_Architect/
 │   │   ├── layouts/
 │   │   ├── hooks/
 │   │   ├── services/
-│   │   └── App.jsx
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
 │   └── package.json
 │
 ├── backend/
@@ -151,10 +154,9 @@ Samyak_Architect/
 │   └── package.json
 │
 ├── docs/
-│   ├── assets/
-│   │   └── samyak-banner.png
 │   └── screenshots/
 │
+├── .gitignore
 └── README.md
 ```
 
@@ -162,14 +164,16 @@ Samyak_Architect/
 
 ## ⚙️ Getting Started
 
-Follow these steps to run the project locally.
+Follow these instructions to run SAMYAK locally.
 
 ### Prerequisites
 
+Make sure you have the following installed:
+
 - Node.js
 - npm
-- MongoDB Atlas account (if using the database)
 - Git
+- MongoDB Atlas account (if using Atlas)
 
 ### 1. Clone the Repository
 
@@ -177,31 +181,31 @@ Follow these steps to run the project locally.
 git clone https://github.com/PriyanshurajPrasad/Samyak_Architect.git
 ```
 
-### 2. Navigate to the Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Samyak_Architect
 ```
 
-### 3. Install Dependencies
-
-Frontend:
+### 3. Install Frontend Dependencies
 
 ```bash
 cd frontend
 npm install
 ```
 
-Backend:
+### 4. Install Backend Dependencies
+
+Open another terminal:
 
 ```bash
-cd ../backend
+cd backend
 npm install
 ```
 
-### 4. Configure Environment Variables
+### 5. Configure Environment Variables
 
-Create the required `.env` files according to the variables referenced in the actual application.
+Create the required `.env` files based on the environment variables used by your application.
 
 Example:
 
@@ -211,20 +215,20 @@ MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Only include variables that your backend actually uses.
+Only configure variables that are actually required by the backend.
 
-**Important:** Never commit `.env` files, database credentials, API keys, or secret tokens to GitHub.
+**Security Note:** Never upload `.env` files, database credentials, private API keys, or secret tokens to GitHub.
 
-### 5. Run the Backend
+### 6. Start the Backend
 
 ```bash
 cd backend
 npm run dev
 ```
 
-Use the backend start command defined in your `package.json` if it differs.
+Use the actual backend start script configured in `package.json`.
 
-### 6. Run the Frontend
+### 7. Start the Frontend
 
 Open another terminal:
 
@@ -233,78 +237,106 @@ cd frontend
 npm run dev
 ```
 
-Vite will display the local development URL in your terminal.
+Vite will provide the local development URL in the terminal.
 
 ---
 
 ## 🖼️ Application Screenshots
 
-### Homepage
+Add your actual application screenshots inside `docs/screenshots/` and use the corresponding image paths below.
+
+### 🏠 Homepage
 
 <p align="center">
-  <img src="docs/screenshots/homepage.png" alt="SAMYAK Homepage" width="100%" />
+  <img src="docs/screenshots/homepage.png" width="100%" alt="SAMYAK Homepage"/>
 </p>
 
-### Projects
+### 🏗️ Projects & Portfolio
 
 <p align="center">
-  <img src="docs/screenshots/projects.png" alt="SAMYAK Projects Page" width="100%" />
+  <img src="docs/screenshots/projects.png" width="100%" alt="SAMYAK Projects"/>
 </p>
 
-### Services
+### 🎨 Services
 
 <p align="center">
-  <img src="docs/screenshots/services.png" alt="SAMYAK Services Page" width="100%" />
+  <img src="docs/screenshots/services.png" width="100%" alt="SAMYAK Services"/>
 </p>
 
-### Journal
+### 💬 Client Perspectives
 
 <p align="center">
-  <img src="docs/screenshots/journal.png" alt="SAMYAK Journal Page" width="100%" />
+  <img src="docs/screenshots/client-perspectives.png" width="100%" alt="SAMYAK Client Perspectives"/>
 </p>
 
-### Contact
+### 📰 Journal
 
 <p align="center">
-  <img src="docs/screenshots/contact.png" alt="SAMYAK Contact Page" width="100%" />
+  <img src="docs/screenshots/journal.png" width="100%" alt="SAMYAK Journal"/>
+</p>
+
+### 📩 Contact
+
+<p align="center">
+  <img src="docs/screenshots/contact.png" width="100%" alt="SAMYAK Contact"/>
 </p>
 
 ---
 
 ## 💡 Advantages & Benefits
 
-- **Premium Brand Presentation:** Creates a professional digital identity for an architecture business.
-- **Better Project Visibility:** Presents architectural work in a structured and visually appealing way.
-- **Improved User Experience:** Makes it easier for visitors to explore services and projects.
-- **Business Enquiries:** Provides a digital channel for potential clients to connect.
-- **Scalable Architecture:** Uses a modern frontend and backend technology stack.
-- **Maintainability:** Separates frontend, backend, and database responsibilities.
+- **Professional Digital Identity:** Establishes a premium online presence for an architecture business.
+- **Better Project Presentation:** Helps visitors explore architectural work through organized visual sections.
+- **Improved User Experience:** Provides structured navigation and an intuitive browsing experience.
+- **Business Connectivity:** Makes it easier for potential clients to discover services and contact the business.
+- **Scalable Technology:** Uses a modern full-stack JavaScript architecture.
+- **Maintainable Codebase:** Separates frontend, backend, and database responsibilities.
 
 ---
 
-## 🎯 Project Highlights
+## 🧩 Core Application Components
 
-- Modern architecture-focused web experience.
-- Premium visual design and structured content presentation.
-- Responsive design approach.
-- Full-stack development using JavaScript technologies.
-- Designed around an architecture and interior design business.
+**Frontend – React.js**
+
+- Builds the user interface and page layouts.
+- Handles navigation and reusable components.
+- Displays project, service, and journal content.
+- Communicates with backend APIs where integrated.
+
+**Backend – Node.js & Express.js**
+
+- Handles server-side application logic.
+- Provides API functionality.
+- Processes frontend requests.
+- Connects application logic with the database.
+
+**Database – MongoDB**
+
+- Stores application data where database integration is implemented.
+- Uses Mongoose for schema-based data modeling.
+- Supports structured data management.
 
 ---
 
-## 🔮 Future Enhancements
+## 🚀 Future Enhancements
 
 - Advanced project filtering and search.
-- Dynamic project management dashboard.
+- Enhanced architectural image and video galleries.
+- Dynamic content management dashboard.
 - Online consultation scheduling.
-- Enhanced media gallery with project videos.
-- Client enquiry management.
-- SEO improvements and performance optimization.
-- Analytics and reporting dashboard.
+- Improved client enquiry management.
+- SEO and performance optimization.
+- Analytics and reporting features.
 
 ---
 
-## 👨‍💻 Developer
+## 📄 License
+
+License information should reflect the license included in the repository. If no license file exists, add an appropriate license before declaring the project open source.
+
+---
+
+## 👨‍💻 Author
 
 **Priyanshuraj Prasad**
 
@@ -317,17 +349,20 @@ Parul University
 
 ---
 
-## 📌 Repository
+## 🔗 Project Repository
 
-**Project Name:** SAMYAK – Architecture & Interior Design
+**SAMYAK – Architecture & Interior Design**
 
-**GitHub Repository:**  
-https://github.com/PriyanshurajPrasad/Samyak_Architect
+[View Source Code on GitHub](https://github.com/PriyanshurajPrasad/Samyak_Architect)
 
 ---
 
 <p align="center">
-  <b>Designed with creativity. Built with purpose.</b>
+  <b>Crafted with creativity. Designed with purpose.</b>
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving the repository a star!
 </p>
 
 <p align="center">
