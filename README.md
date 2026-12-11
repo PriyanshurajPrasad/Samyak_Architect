@@ -71,7 +71,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 
 - Responsive public layout with navigation, footer, SEO metadata, loading states, error states, and empty states.
 - Centralized website settings fetched from the backend for company name, logo, contact details, WhatsApp number, office address, Google Maps URL, social links, business hours, footer content, and SEO defaults.
-- Public API responses are consumed through a centralized Axios instance with automatic token refresh handling for client sessions.
+- API modules use Axios with credentialed requests; admin and client sessions have separate token storage and refresh handling.
 
 #### 2. Home
 
@@ -135,6 +135,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 - Requires privacy consent before submission.
 - Includes FAQ accordion and Google Maps embed when configured through website settings.
 - Successful submissions create an enquiry record, a client record when applicable, notification data, and a unique reference number.
+- When SMTP is configured, enquiry submission sends customer confirmation and admin notification emails where configured.
 
 #### 11. Start a Conversation / Consultation Booking
 
@@ -147,6 +148,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 - Uses fixed consultation time slots and validates that selected dates/times are in the future.
 - Supports up to five image or PDF attachments.
 - Creates a booking with a unique reference number, selected service, preferred date/time, project details, budget range, attachments, and `Pending` status.
+- When SMTP is configured, submission, approval, rejection, and reschedule events send templated customer emails; admin notifications are sent when an admin notification email is configured.
 - Authenticated users can have bookings linked to their account; anonymous submissions remain public form submissions.
 
 #### 12. User Registration and Login
@@ -160,7 +162,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 #### 13. User Account
 
 - Protected `/account` route.
-- Allows users to update profile fields supported by the API.
+- Allows users to update name and phone through the account UI; the profile API also accepts a `profileImage` object.
 - Displays the user's own bookings and enquiries through paginated endpoints.
 - User-owned records are matched by user ID or account email, covering submissions made before and after login.
 
@@ -185,7 +187,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 #### 2. Overview Dashboard
 
 - Protected route: `/admin/dashboard`.
-- Displays KPIs for total/published/featured projects, services, consultations, enquiries, clients, and approved testimonials.
+- Displays KPI cards for projects, services, consultations, enquiries, and clients, including published/featured, active, pending/approved, new/converted, and approved-testimonial context.
 - Includes monthly booking and enquiry trend charts using Recharts.
 - Shows recent bookings and recent enquiries with links into the relevant management modules.
 
@@ -263,6 +265,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 #### 12. Security and Audit Logging
 
 - Backend security controls include Helmet headers, strict CORS origin checks, request sanitization, cookie-aware CSRF checks, API rate limits, stricter auth/public-submit limiters, JWT verification, refresh-token hashing, file signature validation, and centralized error handling.
+- Default rate limits are 300 API requests, 15 authentication attempts, and 20 public submissions per 15 minutes per IP.
 - Authentication and administrative actions can be recorded in `AuditLog` records.
 - Admin audit logs are exposed through a protected `/api/v1/audit-logs` endpoint.
 
@@ -330,7 +333,7 @@ SAMYAK is intended for architecture studios, interior design firms, and creative
 | JavaScript / ES Modules | Application logic across frontend and backend. |
 | React Router DOM | Client-side routing for public, client, and protected admin pages. |
 | Tailwind CSS | Utility-first responsive styling and design-system consistency. |
-| Axios | Centralized HTTP client with interceptors and token refresh handling. |
+| Axios | HTTP client with credentialed requests, interceptors, and session refresh handling. |
 | React Hook Form + Yup | Form state management and schema validation. |
 | Framer Motion | Page and interaction animations with reduced-motion support. |
 | Recharts | Admin dashboard bar and line charts. |
@@ -428,8 +431,9 @@ MongoDB stores application data through Mongoose schemas. The implementation use
 - Status and publication fields are indexed for common admin/public filtering.
 - Text indexes support project, service, blog, client, enquiry, and testimonial search use cases.
 - Password hashes and refresh-token hashes are excluded from normal safe JSON output.
-- Booking slot conflicts are checked through `scheduledSlotKey` and active statuses.
+- Booking slot conflicts are checked through `scheduledSlotKey` for approved bookings.
 - Media cleanup removes replaced Cloudinary assets when parent records change.
+- Embedded `mediaItem` objects store Cloudinary `url`, `publicId`, `resourceType`, `alt`, `caption`, dimensions, duration, bytes, and format for reuse across content models.
 
 ---
 
@@ -609,7 +613,7 @@ Paginated endpoints return pagination metadata and commonly support `page`, `lim
 
 ### Prerequisites
 
-- Node.js 18 or newer.
+- Node.js LTS.
 - npm.
 - MongoDB Atlas cluster or a local MongoDB instance.
 - Optional: Cloudinary account for media uploads.
@@ -705,8 +709,8 @@ Never commit real secrets. Use `.env.example` files as templates and keep actual
 | `CLIENT_URL` | Recommended | Primary frontend origin for CORS/cookies. | `http://localhost:5173` |
 | `ALLOWED_ORIGINS` | Recommended | Comma-separated allowed frontend origins. | `http://localhost:5173` |
 | `JWT_SECRET` | Recommended fallback | Shared JWT fallback secret. | `replace_with_a_strong_random_secret` |
-| `JWT_ACCESS_SECRET` | Yes unless `JWT_SECRET` is set | Access-token signing secret. | `replace_with_a_strong_random_secret` |
-| `JWT_REFRESH_SECRET` | Yes unless `JWT_SECRET` is set | Refresh-token signing secret. | `replace_with_a_different_strong_random_secret` |
+| `JWT_ACCESS_SECRET` | Yes unless `JWT_SECRET` is set | Access-token signing secret; production requires at least 32 characters. | `replace_with_a_strong_random_secret` |
+| `JWT_REFRESH_SECRET` | Yes unless `JWT_SECRET` is set | Refresh-token signing secret; production requires at least 32 characters. | `replace_with_a_different_strong_random_secret` |
 | `JWT_ACCESS_EXPIRES_IN` | No | Access-token lifetime. | `15m` |
 | `JWT_REFRESH_EXPIRES_IN` | No | Refresh-token lifetime. | `7d` |
 | `COOKIE_SECURE` | No | Forces secure cookies when `true`; production defaults toward secure behavior. | `false` |
