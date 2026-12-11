@@ -26,7 +26,7 @@
 
 **SAMYAK** is an architecture and interior design website created to present architectural projects through a refined digital experience.
 
-The platform focuses on combining elegant aesthetics, modern design principles, and intuitive navigation to help visitors explore architectural work, discover services, and connect with the design team.
+The platform combines elegant aesthetics, modern design principles, and intuitive navigation to help visitors explore architectural work, discover services, and connect with the design team.
 
 From residential spaces to commercial environments, SAMYAK aims to communicate the vision behind every project through a clean, sophisticated, and visually engaging interface.
 
@@ -37,8 +37,6 @@ To create a digital space where architecture meets creativity, functionality, an
 ---
 
 ## 🚀 Key Features
-
-> Features listed below should reflect the functionality currently implemented in the project.
 
 ### 1. 🏠 Modern Homepage
 - Premium landing page experience.
@@ -95,8 +93,6 @@ To create a digital space where architecture meets creativity, functionality, an
 
 ## 🏗️ System Architecture
 
-The intended application architecture follows a client-server model:
-
 ```text
                  ┌──────────────────────┐
                  │       VISITOR        │
@@ -127,7 +123,7 @@ The intended application architecture follows a client-server model:
 
 ## 📂 Project Structure
 
-The following is a reference structure. Update it to match the actual repository folders and files.
+Reference structure — update it to match the actual repository.
 
 ```text
 Samyak_Architect/
@@ -155,8 +151,9 @@ Samyak_Architect/
 │   └── package.json
 │
 ├── docs/
-│   └── assets/
-│       └── samyak-banner.png
+│   ├── assets/
+│   │   └── samyak-banner.png
+│   └── screenshots/
 │
 └── README.md
 ```
@@ -168,8 +165,6 @@ Samyak_Architect/
 Follow these steps to run the project locally.
 
 ### Prerequisites
-
-Make sure you have installed:
 
 - Node.js
 - npm
@@ -190,12 +185,14 @@ cd Samyak_Architect
 
 ### 3. Install Dependencies
 
-Install frontend and backend dependencies from their respective directories:
+Frontend:
 
 ```bash
 cd frontend
 npm install
 ```
+
+Backend:
 
 ```bash
 cd ../backend
@@ -204,7 +201,7 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create the required `.env` files according to the variables referenced in the actual application code.
+Create the required `.env` files according to the variables referenced in the actual application.
 
 Example:
 
@@ -236,33 +233,41 @@ cd frontend
 npm run dev
 ```
 
-The Vite development server will display the local URL in your terminal.
+Vite will display the local development URL in your terminal.
 
 ---
 
 ## 🖼️ Application Screenshots
 
-Add genuine screenshots of the implemented application here.
+### Homepage
 
-| Section | Preview |
-|---|---|
-| Homepage | Add homepage screenshot |
-| Projects | Add projects page screenshot |
-| Services | Add services page screenshot |
-| Journal | Add journal screenshot |
-| Contact | Add contact page screenshot |
+<p align="center">
+  <img src="docs/screenshots/homepage.png" alt="SAMYAK Homepage" width="100%" />
+</p>
 
-Suggested screenshot directory:
+### Projects
 
-```text
-docs/
-└── screenshots/
-    ├── homepage.png
-    ├── projects.png
-    ├── services.png
-    ├── journal.png
-    └── contact.png
-```
+<p align="center">
+  <img src="docs/screenshots/projects.png" alt="SAMYAK Projects Page" width="100%" />
+</p>
+
+### Services
+
+<p align="center">
+  <img src="docs/screenshots/services.png" alt="SAMYAK Services Page" width="100%" />
+</p>
+
+### Journal
+
+<p align="center">
+  <img src="docs/screenshots/journal.png" alt="SAMYAK Journal Page" width="100%" />
+</p>
+
+### Contact
+
+<p align="center">
+  <img src="docs/screenshots/contact.png" alt="SAMYAK Contact Page" width="100%" />
+</p>
 
 ---
 
@@ -289,8 +294,6 @@ docs/
 
 ## 🔮 Future Enhancements
 
-Potential improvements for future development:
-
 - Advanced project filtering and search.
 - Dynamic project management dashboard.
 - Online consultation scheduling.
@@ -308,9 +311,9 @@ Potential improvements for future development:
 B.Tech – Information Technology  
 Parul University
 
-- **GitHub:** https://github.com/PriyanshurajPrasad
-- **LinkedIn:** https://www.linkedin.com/in/priyanshuraj-prasad-2098342b7/
-- **Portfolio:** https://priyanshurajprasad.github.io/Priyanshuraj_Portfolio/
+- **GitHub:** [PriyanshurajPrasad](https://github.com/PriyanshurajPrasad)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/priyanshuraj-prasad-2098342b7/)
+- **Portfolio:** [Visit Portfolio](https://priyanshurajprasad.github.io/Priyanshuraj_Portfolio/)
 
 ---
 
