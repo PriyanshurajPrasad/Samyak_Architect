@@ -1,13 +1,7 @@
 import axios from 'axios';
+import { resolveApiBaseUrl } from './apiConfig';
 
-const resolveDefaultApiBaseUrl = () => {
-  if (typeof window !== 'undefined' && window.location?.hostname) {
-    return `${window.location.protocol}//${window.location.hostname}:5000/api/v1`;
-  }
-  return 'http://localhost:5000/api/v1';
-};
-
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || resolveDefaultApiBaseUrl();
+const API_BASE_URL = resolveApiBaseUrl();
 
 let userAccessToken = null;
 let userRefreshToken = null;

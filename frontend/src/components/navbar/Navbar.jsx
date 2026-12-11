@@ -185,10 +185,10 @@ export const Navbar = ({ hasHero = false }) => {
       >
         <div
           ref={containerRef}
-          className={`relative mx-auto flex h-20 w-full max-w-[1520px] items-center justify-between gap-4 px-[clamp(16px,4vw,80px)] ${
-            !isCompact
-              ? 'grid grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] gap-8'
-              : ''
+          className={`relative mx-auto h-20 w-full max-w-[1520px] items-center px-[clamp(16px,4vw,80px)] ${
+            isCompact
+              ? 'flex justify-between gap-4'
+              : 'grid grid-cols-[minmax(max-content,1fr)_auto_minmax(max-content,1fr)] gap-8'
           }`}
         >
           {/* Invisible single-row width probe so ResizeObserver detects real spacing thresholds */}
