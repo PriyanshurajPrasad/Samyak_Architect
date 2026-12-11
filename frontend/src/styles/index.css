@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-dark-brown: #593D2B;
+  --color-warm-brown: #A67C52;
+  --color-ivory-white: #F5F0E8;
+  --color-pure-white: #FFFFFF;
+  --color-sand-beige: #D8C5AF;
+  --color-charcoal: #29231F;
+  --border-subtle: rgba(216, 197, 175, 0.55);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory-white);
+    color: var(--color-charcoal);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: var(--color-dark-brown);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Keep browser autofill styling aligned with the Ivory/White/Charcoal brand palette */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+    box-shadow: 0 0 0 1000px #ffffff inset !important;
+    -webkit-text-fill-color: #29231f !important;
+    caret-color: #29231f;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-ivory-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sand-beige);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-warm-brown);
+}
